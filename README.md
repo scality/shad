@@ -14,6 +14,7 @@
   <a href="https://scality.github.io/shad/explorer.html"><b>Dataset explorer</b></a> ·
   <a href="https://scality.github.io/shad/docs.html"><b>Documentation</b></a> ·
   <a href="notebooks/getting_started.ipynb"><b>Getting-started notebook</b></a> ·
+  <a href="https://arxiv.org/abs/2610.01168"><b>Preprint (NeurIPS 2026)</b></a> ·
   <a href="#citation"><b>Citation</b></a>
 </p>
 
